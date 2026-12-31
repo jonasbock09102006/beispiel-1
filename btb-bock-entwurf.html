@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Entwurf: BOCK Startseite</title>
+<style>
+:root{--ink:#17222b;--muted:#54636f;--bg:#f5f3ee;--card:#fff;--accent:#f2a900;--dark:#17222b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+section{scroll-margin-top:90px}
+body{font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.draft{background:var(--accent);text-align:center;font-size:14px;font-weight:600;padding:6px 16px}
+header{background:#fff;border-bottom:1px solid #e3ded3;position:sticky;top:0;z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.logo img{height:48px;width:auto}
+nav{display:flex;gap:20px;flex-wrap:wrap;font-size:15px}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:3px}
+.hero{background:var(--dark);color:#fff;padding:80px 0}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.1;margin-bottom:20px}
+h1 span{color:var(--accent)}
+.hero p{color:#d5dde3;max-width:62ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:13px 22px;border-radius:8px;font-weight:700;text-decoration:none;background:var(--accent);color:var(--ink)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #5d6e7b}
+section{padding:72px 0}
+h2{font-size:32px;line-height:1.2;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px}
+.card{background:var(--card);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 14px #17222b14}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;background:#d9d4c8}
+.card div{padding:24px;display:flex;flex-direction:column;flex:1;gap:12px}
+.card p{color:var(--muted)}
+.card a{margin-top:auto;font-weight:700}
+.areas{background:#fff}
+.tags{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.tags li{border:1px solid #d8d2c4;border-radius:99px;padding:8px 16px;background:var(--bg)}
+.adv div{border-top:4px solid var(--accent);padding-top:16px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.box{background:#fff;border-radius:12px;padding:28px}
+.box p{color:var(--muted);margin-bottom:14px}
+.contact{background:var(--accent)}
+.contact .btn{background:var(--dark);color:#fff}
+footer{background:var(--dark);color:#c5cfd6;padding:48px 0;font-size:15px}
+footer .grid strong{color:#fff;display:block;margin-bottom:8px}
+footer a{display:block}
+@media(max-width:760px){header{position:static}.hero{padding:48px 0}section{padding:52px 0}}
+.card img.mark{width:auto;max-width:100%;height:44px;aspect-ratio:auto;object-fit:contain;background:none;align-self:flex-start}
+</style>
+</head>
+<body>
+<div class="draft">Gestaltungsentwurf – nicht die offizielle Website</div>
+<header><div class="wrap">
+  <a class="logo" href="#top"><img src="https://www.btb-bock.de/files/content/images/logo/bock_standard.png" alt="BOCK – Bautechnisches Büro, Bauleitung &amp; Bauabrechnung"></a>
+  <nav aria-label="Hauptnavigation">
+    <a href="#leistungen">Leistungen</a>
+    <a href="#vorteile">Vorteile</a>
+    <a href="https://www.btb-bock.de/zertifikate.html">Zertifikate</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div>
+    <h1>Ihr Partner im Tief-, Straßen-, Kanal- und <span>Leitungsbau</span></h1>
+    <p>Bauleitung, Bauabrechnung, SiGeKo und Bautechnisches Büro in Krauthausen bei Eisenach – dazu Vermessung, Dokumentation und Datenerfassung mit der Geodrohne.</p>
+    <div class="btns">
+      <a class="btn" href="tel:+4936926973992">036926 973992</a>
+      <a class="btn ghost" href="#leistungen">Leistungen ansehen</a>
+    </div>
+  </div>
+</div></div>
+
+<section id="leistungen"><div class="wrap">
+  <h2>Was wir für Sie tun</h2>
+  <div class="grid">
+    <article class="card">
+      <img src="https://www.btb-bock.de/files/content/images/inhalt/bock_bauleitung_bauabrechnung_02.jpg" alt="Bauleitung und Bauabrechnung">
+      <div><img class="mark" src="https://www.btb-bock.de/files/content/images/logo/bock_bauleitung-abrechnung.png" alt=""><h3>Bauleitung &amp; Bauabrechnung</h3>
+      <p>Termingerechte, qualitätsgerechte und wirtschaftliche Ausführung. Die externe Abrechnung entlastet Ihre Bauleiter, und die zeitnahe Baustellenabrechnung steigert Ihre Liquidität.</p>
+      <a href="https://www.btb-bock.de/bauleitung-bauabrechnung/informationen.html">Mehr erfahren →</a></div>
+    </article>
+    <article class="card">
+      <img src="https://www.btb-bock.de/files/content/images/inhalt/bock_bagger_04.jpg" alt="Bagger auf der Baustelle">
+      <div><img class="mark" src="https://www.btb-bock.de/files/content/images/logo/bock_bautechnisches-buero.png" alt=""><h3>Bautechnisches Büro</h3>
+      <p>Ingenieurleistungen im Straßen- und Tiefbau mit regionaler Präsenz und Rundum-Betreuung. Wir planen, überwachen und begleiten die Bauausführung.</p>
+      <a href="https://www.btb-bock.de/bautechnisches-buero/informationen.html">Mehr erfahren →</a></div>
+    </article>
+    <article class="card">
+      <img src="https://www.btb-bock.de/files/content/images/inhalt/bock_die_geodrohne_02.jpg" alt="Die Geodrohne">
+      <div><img class="mark" src="https://www.btb-bock.de/files/content/images/logo/bock_die-geodrohne.png" alt=""><h3>Die Geodrohne</h3>
+      <p>Moderne Technologie für Vermessungen, Geländemodelle, Inspektionen sowie Foto- und Filmproduktionen.</p>
+      <a href="https://www.btb-bock.de/die-geodrohne/informationen.html">Mehr erfahren →</a></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="areas"><div class="wrap">
+  <h2>Unsere Fachbereiche</h2>
+  <ul class="tags">
+    <li>Abwasser</li><li>Wasserversorgung</li><li>Straßenbau</li><li>Wasserbau</li>
+    <li>Kabel- und Leitungsbau</li><li>Grundstücksentwässerung</li><li>Projektsteuerung</li>
+  </ul>
+</div></section>
+
+<section id="vorteile"><div class="wrap">
+  <h2>Ihre Vorteile</h2>
+  <div class="grid adv">
+    <div><h3>Hoher Qualitätsstandard</h3><p>Stetige Weiterbildung und Kontrollmanagement</p></div>
+    <div><h3>Up-to-date</h3><p>Einsatz modernster Technik und Software</p></div>
+    <div><h3>Effizient</h3><p>Höhere Wirtschaftlichkeit für Bauunternehmen</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap two">
+  <div class="box">
+    <h3>Unser soziales Engagement</h3>
+    <img src="https://www.btb-bock.de/files/content/images/inhalt/kinderhospiz.jpg" alt="Kinderhospiz Mitteldeutschland" style="max-height:220px;border-radius:8px;margin:12px 0">
+    <p>Statt umfangreicher Weihnachtsgeschenke spenden wir an gemeinnützige Organisationen. 2016 haben wir das Kinderhospiz Mitteldeutschland in Tambach-Dietharz mit 350,00 € unterstützt.</p>
+    <a href="http://www.kinderhospiz-mitteldeutschland.de">Zum Kinderhospiz</a> ·
+    <a href="https://www.btb-bock.de/files/content/downloads/Kinderhospiz.pdf">PDF herunterladen</a>
+  </div>
+  <div class="box">
+    <h3>EFRE-Förderung</h3>
+    <p>Investitionen zur Verbesserung der Wettbewerbsfähigkeit und Produktivität in KMU, gefördert durch das Förderprogramm Thüringen Invest.</p>
+    <img src="https://www.btb-bock.de/files/content/images/logo/efre_eu_logo.svg" alt="EU-EFRE-Logo" style="max-height:80px;margin-bottom:14px">
+    <a href="https://www.btb-bock.de/efre-foerderung.html">Weitere Informationen</a>
+  </div>
+</div></section>
+
+<section class="contact" id="kontakt"><div class="wrap">
+  <h2>Lassen Sie sich beraten.</h2>
+  <p>Sie haben Fragen oder wünschen einen Beratungstermin? Rufen Sie uns an oder schreiben Sie uns.</p>
+  <div class="btns">
+    <a class="btn" href="tel:+4936926973992">036926 973992</a>
+    <a class="btn" href="mailto:gunnar.bock@btb-bock.de">E-Mail schreiben</a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap grid">
+  <div><strong>Büro Gunnar Bock</strong>Hinter der Strut 6<br>99819 Krauthausen</div>
+  <div><strong>Kontakt</strong>Telefon: 036926 973992<br>Fax: 036926 973993<a href="mailto:gunnar.bock@btb-bock.de">gunnar.bock@btb-bock.de</a></div>
+  <div><strong>Rechtliches</strong><a href="https://www.btb-bock.de/impressum-110.html">Impressum</a><a href="https://www.btb-bock.de/datenschutz.html">Datenschutz</a></div>
+</div></footer>
+</body>
+</html>
